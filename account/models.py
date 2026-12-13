@@ -37,3 +37,4 @@ class User(db.Model, UserMixin):
     name = db.Column(db.String(100), nullable=True)
     avatar = db.Column(db.String(150), nullable=False, default="images/anonymous.png")
 
+"""
