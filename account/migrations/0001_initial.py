@@ -19,3 +19,9 @@ class Migration(migrations.Migration):
                 ('password_hash', models.CharField(max_length=128)),
                 ('created', models.DateTimeField(auto_now_add=True)),
                 ('updated', models.DateTimeField(auto_now=True)),
+            ],
+            options={
+                'db_table': 'user',
+            },
+        ),
+    ]
