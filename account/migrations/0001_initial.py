@@ -21,3 +21,7 @@ class Migration(migrations.Migration):
                 ('updated', models.DateTimeField(auto_now=True)),
             ],
             options={
+                'db_table': 'user',
+            },
+        ),
+    ]
