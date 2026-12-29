@@ -25,3 +25,8 @@ class User(models.Model):
 
     def __str__(self):
         return self.email
+
+
+
+"""
+class User(db.Model, UserMixin):
