@@ -17,3 +17,13 @@ def register():
         except IntegrityError:
             flash("Username / Email already registerd!", "danger")
             return render_template("register.html", form=form)
+        return redirect(url_for("index"))
+    return render_template("register.html", form=form)
+
+
+@bp.route("/login", methods=["GET", "POST"])
+def login():
+    form = LoginForm()
+    if form.validate_on_submit():
+        session.clear()
+        user = User.objects.filter(email=form.email.data).first()
