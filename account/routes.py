@@ -11,3 +11,9 @@ def register():
     if form.validate_on_submit():
         user = User()
         form.populate_obj(user)
+        user.password = form.password1.data
+        try:
+            user.save()
+        except IntegrityError:
+            flash("Username / Email already registerd!", "danger")
+            return render_template("register.html", form=form)
