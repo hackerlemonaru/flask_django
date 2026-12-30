@@ -12,13 +12,3 @@ def create_app():
     app.config.from_pyfile("../settings.py")
 
     db.init_app(app)
-    toolbar.init_app(app)
-
-    from account.routes import bp as account
-    app.register_blueprint(account, url_prefix="/account")
-
-    @app.route("/")
-    def index():
-        return render_template("layout.html")
-
-    return app
