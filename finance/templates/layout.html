@@ -35,3 +35,9 @@
                 {% endif %}
             </div>
         </nav>
+
+        <main class="container p-5">
+            {{ flash.render() }}
+            {% block main %}{% endblock %}
+        </main>
+
