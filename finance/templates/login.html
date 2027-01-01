@@ -5,14 +5,3 @@
 
 {% block main %}
 <div class="row">
-    <div class="col-md-6 offset-md-3">
-        <h3>LogIn</h3>
-        <form method="POST" novalidate>
-    		{{ form.csrf_token }}
-    		{{ render_field(form.email) }}
-            {{ render_field(form.password) }}
-    		<button type="Submit" class="btn btn-success">Log In</button>
-    	</form>
-    </div>
-</div>
-{% endblock %}
