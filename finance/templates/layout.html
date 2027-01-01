@@ -27,3 +27,11 @@
                     <ul class="navbar-nav ml-auto mt-2">
                         {{ nav_link('account.logout', 'Log Out') }}
                     </ul>
+                {% else %}
+                    <ul class="navbar-nav ml-auto mt-2">
+                        {{ nav_link('account.login', 'Log In') }}
+                        {{ nav_link('account.register', 'Sign Up') }}
+                    </ul>
+                {% endif %}
+            </div>
+        </nav>
