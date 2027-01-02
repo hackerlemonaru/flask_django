@@ -8,3 +8,10 @@
       			{% for error in field.errors %}
 				{{ error }}<br>
 				{% endfor %}
+        	</div>
+        {% else %}
+        {{ field(class="form-control", **kwargs, )|safe }}
+		{% endif %}
+
+	</div>
+</div>
